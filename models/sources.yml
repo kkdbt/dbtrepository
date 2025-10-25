@@ -1,0 +1,12 @@
+sources:
+  - name: s1
+    database: hdfc_db
+    schema: dev_Schema
+    tables:
+      - name: customers
+      - name: orders      
+      - name: payment   
+      - name: t_ticket_track      
+      - name: t_customers    
+      - name: t_nations       
+      - name: t_discount  

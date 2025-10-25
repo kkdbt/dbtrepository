@@ -1,0 +1,1 @@
+select * from hdfc_db.hdfc_schema.customers where  status='Y'
